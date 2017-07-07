@@ -64,3 +64,4 @@ Official website: www.oxcoin.net
 
 Note: the white paper is the 1 edition of the Niu Niu white paper, which will be launched in accordance with the development needs and strategic adjustment of Niu Niu, and will release the 2 edition of the Niu Niu white paper
 
+牛牛币白皮书V1.0（中文版）[[https://github.com/Cattlecurrency/Cattle-currency/wiki/%E7%89%9B%E7%89%9B%E9%A1%B9%E7%9B%AE%E7%99%BD%E7%9A%AE%E4%B9%A6V1.0%EF%BC%88%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89]]
